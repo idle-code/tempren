@@ -175,6 +175,18 @@ class TestPathMode(CommonModeTestsBase):
 
 @pytest.mark.parametrize("mode_flag", ["-d", "--directory"])
 class TestDirectoryMode:
+    def test_explicit_parent_before_child(self, nested_data_dir: Path, mode_flag: str):
+        parent = nested_data_dir / "second"
+        child = parent / "third"
+
+        stdout, stderr, error_code = run_tempren(
+            mode_flag, "new-%Name()", parent, child
+        )
+
+        assert error_code == ErrorCode.SUCCESS
+        renamed = nested_data_dir / "new-second" / "new-third"
+        assert (renamed / "level-3.file").is_file()
+
     def test_single_directory_mode(self, nested_data_dir: Path, mode_flag: str):
         stdout, stderr, error_code = run_tempren(
             mode_flag, "%Upper{%Name()}", nested_data_dir / "first"

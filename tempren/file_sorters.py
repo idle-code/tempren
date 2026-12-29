@@ -47,4 +47,5 @@ class TemplateFileSorter(FileSorter):
 
 class PathDepthSorter(FileSorter):
     def __call__(self, files: Iterable[File]) -> Iterable[File]:
-        return sorted(files, key=lambda f: (len(f.relative_path.parts),), reverse=True)
+        # Explicitly listed directories are each relative to their own parent.
+        return sorted(files, key=lambda f: len(f.absolute_path.parts), reverse=True)
