@@ -68,30 +68,28 @@ class _TreeVisitor(TagTemplateParserVisitor):
     def visitRootPattern(self, ctx: TagTemplateParser.RootPatternContext) -> Pattern:
         return self.visitPattern(ctx.pattern())
 
-    def visitPipeList(
-        self, ctx: TagTemplateParser.PipeListContext
-    ) -> list[TagPlaceholder]:
+    def visitPipe(self, ctx: TagTemplateParser.PipeContext) -> TagPlaceholder:
         if ctx.errorNonTagInPipeList:
-            non_tag_symbol = ctx.errorNonTagInPipeList.children[0].symbol
-            raise TemplateSyntaxError(
-                message=f"non-tag in the pipe list"
-            ).with_location(location_from_symbol(non_tag_symbol))
-        tag_list = self.visitChildren(ctx)
-        return list(filter(bool, tag_list))
+            non_tag_symbol = ctx.errorNonTagInPipeList.TEXT().getSymbol()
+            raise TemplateSyntaxError("non-tag in the pipe list").with_location(
+                location_from_symbol(non_tag_symbol)
+            )
+        return self.visitTag(ctx.tag())
 
     def visitPattern(
         self, ctx: TagTemplateParser.PatternContext
     ) -> PatternElementSequence:
-        pattern_elements = self.visitChildren(ctx)
-        pipe_list = ctx.pipeList()
-        if pipe_list:
-            pipe_tags = self.visitPipeList(pipe_list)
-            context = PatternElementSequence(pattern_elements[:-1])
-            for tag_placeholder in pipe_tags:
-                tag_placeholder.context = context
-                context = PatternElementSequence([tag_placeholder])
-            return context
-        return PatternElementSequence(pattern_elements)
+        elements: list[PatternElement] = []
+        for child in ctx.getChildren():
+            if isinstance(child, TagTemplateParser.PipeContext):
+                # Consume the whole prefix of this (sub)template. Later
+                # elements are siblings of the piped tag, not its context.
+                tag = self.visitPipe(child)
+                tag.context = PatternElementSequence(elements)
+                elements = [tag]
+            else:
+                elements.append(self.visit(child))
+        return PatternElementSequence(elements)
 
     def visitTag(self, ctx: TagTemplateParser.TagContext) -> TagPlaceholder:
         category_name = None

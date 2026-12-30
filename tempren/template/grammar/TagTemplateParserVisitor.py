@@ -18,8 +18,8 @@ class TagTemplateParserVisitor(ParseTreeVisitor):
     def visitTag(self, ctx: TagTemplateParser.TagContext):
         return self.visitChildren(ctx)
 
-    # Visit a parse tree produced by TagTemplateParser#pipeList.
-    def visitPipeList(self, ctx: TagTemplateParser.PipeListContext):
+    # Visit a parse tree produced by TagTemplateParser#pipe.
+    def visitPipe(self, ctx: TagTemplateParser.PipeContext):
         return self.visitChildren(ctx)
 
     # Visit a parse tree produced by TagTemplateParser#pattern.

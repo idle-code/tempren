@@ -218,6 +218,19 @@ class TestParser:
 
         assert pattern == equivalent_pattern
 
+    @pytest.mark.parametrize(
+        "pattern, equivalent",
+        [
+            ("%Base()|%Upper()%Ext()", "%Upper(){%Base()}%Ext()"),
+            ("a%Name()|%Strip()|%Upper()-b", "%Upper(){%Strip(){a%Name()}}-b"),
+            ("a|%Upper()b|%Lower()c", "%Lower(){%Upper(){a}b}c"),
+            ("x%Outer{a|%Inner()b}y", "x%Outer{%Inner(){a}b}y"),
+            (r"a\|b|%Text.Pad(4, left)\|c", r"%Text.Pad(4, left){a\|b}\|c"),
+        ],
+    )
+    def test_pipe_with_suffix(self, pattern, equivalent):
+        assert parse(pattern) == parse(equivalent)
+
 
 class TestParserSyntaxErrors:
     def test_missing_closing_argument_bracket(self):
@@ -303,6 +316,13 @@ class TestParserSyntaxErrors:
 
         assert "non-tag in the pipe list" in syntax_error.value.message
         assert syntax_error.value.location == Location(1, 5, 4)
+
+    def test_non_tag_after_piped_suffix(self):
+        with pytest.raises(TemplateSyntaxError) as syntax_error:
+            parse("a|%Upper()b|oops")
+
+        assert "non-tag in the pipe list" in syntax_error.value.message
+        assert syntax_error.value.location == Location(1, 12, 4)
 
 
 class TestParserSemanticErrors:
