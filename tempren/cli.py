@@ -23,6 +23,7 @@ from tempren.exceptions import (
 from tempren.frontend import SkipReason
 from tempren.primitives import CategoryName, File, QualifiedTagName, TagName
 from tempren.template.exceptions import TagError, TemplateError
+from tempren.template.registry import AmbiguousNameError, TagRegistry
 
 from .pipeline import (
     ConflictResolutionStrategy,
@@ -233,6 +234,25 @@ class _ListAvailableTags(argparse.Action):
         parser.exit()
 
 
+def search_tag_descriptions(registry: TagRegistry, query: str) -> list[str]:
+    phrase = " ".join(query.casefold().split())
+    if not phrase:
+        return []
+
+    matches = []
+    for category, tags in sorted(registry.category_map.items()):
+        for name, factory in sorted(tags.tag_map.items()):
+            descriptions = (factory.short_description, factory.long_description)
+            if any(
+                text and phrase in " ".join(text.casefold().split())
+                for text in descriptions
+            ):
+                matches.append(
+                    f"{category.capitalize()}.{name} - {factory.short_description}"
+                )
+    return matches
+
+
 class _ShowHelp(argparse.Action):
     def __call__(
         self,
@@ -259,8 +279,17 @@ class _ShowHelp(argparse.Action):
                     qualified_name = QualifiedTagName(TagName(raw_tag_name))
 
                 tag_factory = registry.get_tag_factory(qualified_name)
-            except TagError as tag_error:
-                parser.exit(ErrorCode.USAGE_ERROR, str(tag_error))
+            except AmbiguousNameError as error:
+                parser.exit(ErrorCode.USAGE_ERROR, str(error))
+            except (TagError, ValueError) as error:
+                matches = search_tag_descriptions(registry, raw_tag_name)
+                if matches:
+                    log.info("\n".join(matches))
+                    parser.exit()
+                message = f"No matching tags for {raw_tag_name!r}"
+                if isinstance(error, TagError):
+                    message = f"{error}. {message}"
+                parser.exit(ErrorCode.USAGE_ERROR, message)
                 # noinspection PyUnreachableCode
                 raise  # NOCOVER: required by mypy
             log.info("")
@@ -517,8 +546,8 @@ def process_cli_configuration(argv: list[str]) -> RuntimeConfiguration:
         action=_ShowHelp,
         type=str,
         nargs="?",
-        metavar="tag_name",
-        help="Show help message or tag documentation and exit",
+        metavar="tag_or_query",
+        help="Show help, look up a tag or search tag descriptions and exit",
     )
     parser.add_argument(
         "--version",
