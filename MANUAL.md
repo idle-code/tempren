@@ -241,8 +241,6 @@ The symbol after the tag name indicates context requirements:
 - `[{...}]` symbol denotes that the tag **can** use the context if one is passed to it
 
 ### Pipe list sugar
-> Note: Currently pipe list syntax is limited as it has to be the last element of the whole (sub)template.
-> This might change in the future.
 
 Sometimes it is desirable to create a chain of context invocations such as:
 ```
@@ -255,7 +253,20 @@ and above expression can be written as:
 %Name()|%Strip()|%Collapse()|%Lower()
 ```
 
-In the pipe list, there can be no contexts (therefore no curly braces) as the context is passed directly from the previous tag - from left to right.
+Each pipe passes everything to its left in the current template (or inside
+the current pair of braces) as the next tag's context. You can append text
+and tags after the pipe. For example, to uppercase the base name but keep
+the original extension, use either of these equivalent templates:
+
+```
+%Base()|%Upper()%Ext()
+%Upper(){%Base()}%Ext()
+```
+
+Both turn `report.txt` into `REPORT.txt`. A later pipe also receives any
+text and tags appended since the previous pipe. For example,
+`a|%Upper()B|%Lower()` is equivalent to `%Lower(){%Upper(){a}B}`.
+The tag after a pipe takes its context from the pipe, so omit the braces.
 
 > Note: For pipe list syntax, an empty argument list is required to denote the end of the tag name.
 > This behaviour might change in the future.

@@ -16,13 +16,12 @@ tag
     | errorMissingTagId=TAG_START CONTEXT_START pattern CONTEXT_END
     ;
 
-pipeList
-    : (PIPE tag)+
-    | (PIPE errorNonTagInPipeList=rawText)+
+pipe
+    : PIPE (tag | errorNonTagInPipeList=rawText)
     ;
 
 pattern
-    : (rawText | tag)* pipe_list=pipeList?
+    : (rawText | tag | pipe)*
     ;
 
 argumentList

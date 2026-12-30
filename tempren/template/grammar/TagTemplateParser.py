@@ -16,7 +16,7 @@ def serializedATN():
         4,
         1,
         19,
-        125,
+        114,
         2,
         0,
         7,
@@ -154,80 +154,53 @@ def serializedATN():
         2,
         1,
         2,
-        4,
+        1,
         2,
-        67,
-        8,
-        2,
-        11,
-        2,
-        12,
+        3,
         2,
         68,
-        1,
+        8,
         2,
         1,
-        2,
-        4,
-        2,
+        3,
+        1,
+        3,
+        1,
+        3,
+        5,
+        3,
         73,
         8,
-        2,
-        11,
-        2,
-        12,
-        2,
-        74,
-        3,
-        2,
-        77,
-        8,
-        2,
-        1,
-        3,
-        1,
-        3,
-        5,
-        3,
-        81,
-        8,
         3,
         10,
         3,
         12,
         3,
+        76,
+        9,
+        3,
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        1,
+        4,
+        5,
+        4,
         84,
-        9,
-        3,
-        1,
-        3,
-        3,
-        3,
+        8,
+        4,
+        10,
+        4,
+        12,
+        4,
         87,
-        8,
-        3,
-        1,
-        4,
-        1,
-        4,
-        1,
-        4,
-        1,
-        4,
-        1,
-        4,
-        1,
-        4,
-        5,
-        4,
-        95,
-        8,
-        4,
-        10,
-        4,
-        12,
-        4,
-        98,
         9,
         4,
         1,
@@ -246,19 +219,19 @@ def serializedATN():
         4,
         5,
         4,
-        107,
+        96,
         8,
         4,
         10,
         4,
         12,
         4,
-        110,
+        99,
         9,
         4,
         3,
         4,
-        112,
+        101,
         8,
         4,
         1,
@@ -273,7 +246,7 @@ def serializedATN():
         5,
         3,
         5,
-        119,
+        108,
         8,
         5,
         1,
@@ -303,7 +276,7 @@ def serializedATN():
         0,
         15,
         17,
-        139,
+        126,
         0,
         16,
         1,
@@ -317,37 +290,37 @@ def serializedATN():
         0,
         0,
         4,
-        76,
+        64,
         1,
         0,
         0,
         0,
         6,
-        82,
+        74,
         1,
         0,
         0,
         0,
         8,
-        111,
+        100,
         1,
         0,
         0,
         0,
         10,
-        118,
+        107,
         1,
         0,
         0,
         0,
         12,
-        120,
+        109,
         1,
         0,
         0,
         0,
         14,
-        122,
+        111,
         1,
         0,
         0,
@@ -701,459 +674,378 @@ def serializedATN():
         0,
         0,
         64,
-        65,
+        67,
         5,
         3,
         0,
         0,
         65,
-        67,
+        68,
         3,
         2,
         1,
         0,
         66,
-        64,
+        68,
+        3,
+        14,
+        7,
+        0,
+        67,
+        65,
         1,
         0,
         0,
         0,
         67,
-        68,
-        1,
-        0,
-        0,
-        0,
-        68,
         66,
         1,
         0,
         0,
         0,
         68,
-        69,
-        1,
-        0,
-        0,
-        0,
-        69,
-        77,
-        1,
-        0,
-        0,
-        0,
-        70,
-        71,
-        5,
-        3,
-        0,
-        0,
-        71,
-        73,
-        3,
-        14,
-        7,
-        0,
-        72,
-        70,
-        1,
-        0,
-        0,
-        0,
-        73,
-        74,
-        1,
-        0,
-        0,
-        0,
-        74,
-        72,
-        1,
-        0,
-        0,
-        0,
-        74,
-        75,
-        1,
-        0,
-        0,
-        0,
-        75,
-        77,
-        1,
-        0,
-        0,
-        0,
-        76,
-        66,
-        1,
-        0,
-        0,
-        0,
-        76,
-        72,
-        1,
-        0,
-        0,
-        0,
-        77,
         5,
         1,
         0,
         0,
         0,
-        78,
-        81,
+        69,
+        73,
         3,
         14,
         7,
         0,
-        79,
-        81,
+        70,
+        73,
         3,
         2,
         1,
         0,
-        80,
-        78,
-        1,
-        0,
-        0,
-        0,
-        80,
-        79,
-        1,
-        0,
-        0,
-        0,
-        81,
-        84,
-        1,
-        0,
-        0,
-        0,
-        82,
-        80,
-        1,
-        0,
-        0,
-        0,
-        82,
-        83,
-        1,
-        0,
-        0,
-        0,
-        83,
-        86,
-        1,
-        0,
-        0,
-        0,
-        84,
-        82,
-        1,
-        0,
-        0,
-        0,
-        85,
-        87,
+        71,
+        73,
         3,
         4,
         2,
         0,
-        86,
-        85,
+        72,
+        69,
         1,
         0,
         0,
         0,
-        86,
-        87,
+        72,
+        70,
         1,
         0,
         0,
         0,
-        87,
+        72,
+        71,
+        1,
+        0,
+        0,
+        0,
+        73,
+        76,
+        1,
+        0,
+        0,
+        0,
+        74,
+        72,
+        1,
+        0,
+        0,
+        0,
+        74,
+        75,
+        1,
+        0,
+        0,
+        0,
+        75,
         7,
         1,
         0,
         0,
         0,
-        88,
-        89,
+        76,
+        74,
+        1,
+        0,
+        0,
+        0,
+        77,
+        78,
         5,
         9,
         0,
         0,
-        89,
-        112,
-        5,
-        13,
-        0,
-        0,
-        90,
-        91,
-        5,
-        9,
-        0,
-        0,
-        91,
-        96,
-        3,
-        10,
-        5,
-        0,
-        92,
-        93,
-        5,
-        14,
-        0,
-        0,
-        93,
-        95,
-        3,
-        10,
-        5,
-        0,
-        94,
-        92,
-        1,
-        0,
-        0,
-        0,
-        95,
-        98,
-        1,
-        0,
-        0,
-        0,
-        96,
-        94,
-        1,
-        0,
-        0,
-        0,
-        96,
-        97,
-        1,
-        0,
-        0,
-        0,
-        97,
-        99,
-        1,
-        0,
-        0,
-        0,
-        98,
-        96,
-        1,
-        0,
-        0,
-        0,
-        99,
-        100,
-        5,
-        13,
-        0,
-        0,
-        100,
-        112,
-        1,
-        0,
-        0,
-        0,
+        78,
         101,
-        112,
+        5,
+        13,
+        0,
+        0,
+        79,
+        80,
         5,
         9,
         0,
         0,
-        102,
-        103,
-        5,
-        9,
-        0,
-        0,
-        103,
-        108,
+        80,
+        85,
         3,
         10,
         5,
         0,
-        104,
-        105,
+        81,
+        82,
         5,
         14,
         0,
         0,
-        105,
-        107,
+        82,
+        84,
         3,
         10,
         5,
         0,
-        106,
-        104,
+        83,
+        81,
         1,
         0,
         0,
         0,
-        107,
-        110,
+        84,
+        87,
         1,
         0,
         0,
         0,
-        108,
-        106,
+        85,
+        83,
         1,
         0,
         0,
         0,
-        108,
-        109,
+        85,
+        86,
         1,
         0,
         0,
         0,
-        109,
-        112,
-        1,
-        0,
-        0,
-        0,
-        110,
-        108,
-        1,
-        0,
-        0,
-        0,
-        111,
+        86,
         88,
         1,
         0,
         0,
         0,
-        111,
-        90,
+        87,
+        85,
         1,
         0,
         0,
         0,
-        111,
+        88,
+        89,
+        5,
+        13,
+        0,
+        0,
+        89,
         101,
         1,
         0,
         0,
         0,
-        111,
-        102,
+        90,
+        101,
+        5,
+        9,
+        0,
+        0,
+        91,
+        92,
+        5,
+        9,
+        0,
+        0,
+        92,
+        97,
+        3,
+        10,
+        5,
+        0,
+        93,
+        94,
+        5,
+        14,
+        0,
+        0,
+        94,
+        96,
+        3,
+        10,
+        5,
+        0,
+        95,
+        93,
         1,
         0,
         0,
         0,
-        112,
+        96,
+        99,
+        1,
+        0,
+        0,
+        0,
+        97,
+        95,
+        1,
+        0,
+        0,
+        0,
+        97,
+        98,
+        1,
+        0,
+        0,
+        0,
+        98,
+        101,
+        1,
+        0,
+        0,
+        0,
+        99,
+        97,
+        1,
+        0,
+        0,
+        0,
+        100,
+        77,
+        1,
+        0,
+        0,
+        0,
+        100,
+        79,
+        1,
+        0,
+        0,
+        0,
+        100,
+        90,
+        1,
+        0,
+        0,
+        0,
+        100,
+        91,
+        1,
+        0,
+        0,
+        0,
+        101,
         9,
         1,
         0,
         0,
         0,
-        113,
-        114,
+        102,
+        103,
         5,
         18,
         0,
         0,
-        114,
-        115,
+        103,
+        104,
         5,
         19,
         0,
         0,
-        115,
-        119,
+        104,
+        108,
         3,
         12,
         6,
         0,
-        116,
-        119,
+        105,
+        108,
         5,
         18,
         0,
         0,
-        117,
-        119,
+        106,
+        108,
         3,
         12,
         6,
         0,
-        118,
-        113,
+        107,
+        102,
         1,
         0,
         0,
         0,
-        118,
-        116,
+        107,
+        105,
         1,
         0,
         0,
         0,
-        118,
-        117,
+        107,
+        106,
         1,
         0,
         0,
         0,
-        119,
+        108,
         11,
         1,
         0,
         0,
         0,
-        120,
-        121,
+        109,
+        110,
         7,
         0,
         0,
         0,
-        121,
+        110,
         13,
         1,
         0,
         0,
         0,
-        122,
-        123,
+        111,
+        112,
         5,
         4,
         0,
         0,
-        123,
+        112,
         15,
         1,
         0,
         0,
         0,
-        15,
+        12,
         22,
         30,
         35,
         51,
         62,
-        68,
+        67,
+        72,
         74,
-        76,
-        80,
-        82,
-        86,
-        96,
-        108,
-        111,
-        118,
+        85,
+        97,
+        100,
+        107,
     ]
 
 
@@ -1214,7 +1106,7 @@ class TagTemplateParser(Parser):
 
     RULE_rootPattern = 0
     RULE_tag = 1
-    RULE_pipeList = 2
+    RULE_pipe = 2
     RULE_pattern = 3
     RULE_argumentList = 4
     RULE_argument = 5
@@ -1224,7 +1116,7 @@ class TagTemplateParser(Parser):
     ruleNames = [
         "rootPattern",
         "tag",
-        "pipeList",
+        "pipe",
         "pattern",
         "argumentList",
         "argument",
@@ -1482,7 +1374,7 @@ class TagTemplateParser(Parser):
             self.exitRule()
         return localctx
 
-    class PipeListContext(ParserRuleContext):
+    class PipeContext(ParserRuleContext):
         __slots__ = "parser"
 
         def __init__(
@@ -1492,79 +1384,44 @@ class TagTemplateParser(Parser):
             self.parser = parser
             self.errorNonTagInPipeList = None  # RawTextContext
 
-        def PIPE(self, i: int = None):
-            if i is None:
-                return self.getTokens(TagTemplateParser.PIPE)
-            else:
-                return self.getToken(TagTemplateParser.PIPE, i)
+        def PIPE(self):
+            return self.getToken(TagTemplateParser.PIPE, 0)
 
-        def tag(self, i: int = None):
-            if i is None:
-                return self.getTypedRuleContexts(TagTemplateParser.TagContext)
-            else:
-                return self.getTypedRuleContext(TagTemplateParser.TagContext, i)
+        def tag(self):
+            return self.getTypedRuleContext(TagTemplateParser.TagContext, 0)
 
-        def rawText(self, i: int = None):
-            if i is None:
-                return self.getTypedRuleContexts(TagTemplateParser.RawTextContext)
-            else:
-                return self.getTypedRuleContext(TagTemplateParser.RawTextContext, i)
+        def rawText(self):
+            return self.getTypedRuleContext(TagTemplateParser.RawTextContext, 0)
 
         def getRuleIndex(self):
-            return TagTemplateParser.RULE_pipeList
+            return TagTemplateParser.RULE_pipe
 
         def accept(self, visitor: ParseTreeVisitor):
-            if hasattr(visitor, "visitPipeList"):
-                return visitor.visitPipeList(self)
+            if hasattr(visitor, "visitPipe"):
+                return visitor.visitPipe(self)
             else:
                 return visitor.visitChildren(self)
 
-    def pipeList(self):
-        localctx = TagTemplateParser.PipeListContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 4, self.RULE_pipeList)
+    def pipe(self):
+        localctx = TagTemplateParser.PipeContext(self, self._ctx, self.state)
+        self.enterRule(localctx, 4, self.RULE_pipe)
         try:
-            self.state = 76
+            self.enterOuterAlt(localctx, 1)
+            self.state = 64
+            self.match(TagTemplateParser.PIPE)
+            self.state = 67
             self._errHandler.sync(self)
-            la_ = self._interp.adaptivePredict(self._input, 7, self._ctx)
-            if la_ == 1:
-                self.enterOuterAlt(localctx, 1)
+            token = self._input.LA(1)
+            if token in [2]:
+                self.state = 65
+                self.tag()
+                pass
+            elif token in [4]:
                 self.state = 66
-                self._errHandler.sync(self)
-                _alt = 1
-                while _alt != 2 and _alt != ATN.INVALID_ALT_NUMBER:
-                    if _alt == 1:
-                        self.state = 64
-                        self.match(TagTemplateParser.PIPE)
-                        self.state = 65
-                        self.tag()
-
-                    else:
-                        raise NoViableAltException(self)
-                    self.state = 68
-                    self._errHandler.sync(self)
-                    _alt = self._interp.adaptivePredict(self._input, 5, self._ctx)
-
+                localctx.errorNonTagInPipeList = self.rawText()
                 pass
-
-            elif la_ == 2:
-                self.enterOuterAlt(localctx, 2)
-                self.state = 72
-                self._errHandler.sync(self)
-                _alt = 1
-                while _alt != 2 and _alt != ATN.INVALID_ALT_NUMBER:
-                    if _alt == 1:
-                        self.state = 70
-                        self.match(TagTemplateParser.PIPE)
-                        self.state = 71
-                        localctx.errorNonTagInPipeList = self.rawText()
-
-                    else:
-                        raise NoViableAltException(self)
-                    self.state = 74
-                    self._errHandler.sync(self)
-                    _alt = self._interp.adaptivePredict(self._input, 6, self._ctx)
-
-                pass
+            else:
+                raise NoViableAltException(self)
 
         except RecognitionException as re:
             localctx.exception = re
@@ -1582,7 +1439,6 @@ class TagTemplateParser(Parser):
         ):
             super().__init__(parent, invokingState)
             self.parser = parser
-            self.pipe_list = None  # PipeListContext
 
         def rawText(self, i: int = None):
             if i is None:
@@ -1596,8 +1452,11 @@ class TagTemplateParser(Parser):
             else:
                 return self.getTypedRuleContext(TagTemplateParser.TagContext, i)
 
-        def pipeList(self):
-            return self.getTypedRuleContext(TagTemplateParser.PipeListContext, 0)
+        def pipe(self, i: int = None):
+            if i is None:
+                return self.getTypedRuleContexts(TagTemplateParser.PipeContext)
+            else:
+                return self.getTypedRuleContext(TagTemplateParser.PipeContext, i)
 
         def getRuleIndex(self):
             return TagTemplateParser.RULE_pattern
@@ -1613,35 +1472,32 @@ class TagTemplateParser(Parser):
         self.enterRule(localctx, 6, self.RULE_pattern)
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 82
+            self.state = 74
             self._errHandler.sync(self)
-            _alt = self._interp.adaptivePredict(self._input, 9, self._ctx)
+            _alt = self._interp.adaptivePredict(self._input, 7, self._ctx)
             while _alt != 2 and _alt != ATN.INVALID_ALT_NUMBER:
                 if _alt == 1:
-                    self.state = 80
+                    self.state = 72
                     self._errHandler.sync(self)
                     token = self._input.LA(1)
                     if token in [4]:
-                        self.state = 78
+                        self.state = 69
                         self.rawText()
                         pass
                     elif token in [2]:
-                        self.state = 79
+                        self.state = 70
                         self.tag()
+                        pass
+                    elif token in [3]:
+                        self.state = 71
+                        self.pipe()
                         pass
                     else:
                         raise NoViableAltException(self)
 
-                self.state = 84
+                self.state = 76
                 self._errHandler.sync(self)
-                _alt = self._interp.adaptivePredict(self._input, 9, self._ctx)
-
-            self.state = 86
-            self._errHandler.sync(self)
-            la_ = self._interp.adaptivePredict(self._input, 10, self._ctx)
-            if la_ == 1:
-                self.state = 85
-                localctx.pipe_list = self.pipeList()
+                _alt = self._interp.adaptivePredict(self._input, 7, self._ctx)
 
         except RecognitionException as re:
             localctx.exception = re
@@ -1693,42 +1549,42 @@ class TagTemplateParser(Parser):
         self.enterRule(localctx, 8, self.RULE_argumentList)
         self._la = 0  # Token type
         try:
-            self.state = 111
+            self.state = 100
             self._errHandler.sync(self)
-            la_ = self._interp.adaptivePredict(self._input, 13, self._ctx)
+            la_ = self._interp.adaptivePredict(self._input, 10, self._ctx)
             if la_ == 1:
                 self.enterOuterAlt(localctx, 1)
-                self.state = 88
+                self.state = 77
                 self.match(TagTemplateParser.ARGS_START)
-                self.state = 89
+                self.state = 78
                 self.match(TagTemplateParser.ARGS_END)
                 pass
 
             elif la_ == 2:
                 self.enterOuterAlt(localctx, 2)
-                self.state = 90
+                self.state = 79
                 self.match(TagTemplateParser.ARGS_START)
-                self.state = 91
+                self.state = 80
                 self.argument()
-                self.state = 96
+                self.state = 85
                 self._errHandler.sync(self)
                 _la = self._input.LA(1)
                 while _la == 14:
-                    self.state = 92
+                    self.state = 81
                     self.match(TagTemplateParser.ARG_SEPARATOR)
-                    self.state = 93
+                    self.state = 82
                     self.argument()
-                    self.state = 98
+                    self.state = 87
                     self._errHandler.sync(self)
                     _la = self._input.LA(1)
 
-                self.state = 99
+                self.state = 88
                 self.match(TagTemplateParser.ARGS_END)
                 pass
 
             elif la_ == 3:
                 self.enterOuterAlt(localctx, 3)
-                self.state = 101
+                self.state = 90
                 localctx.errorUnclosedArgumentList = self.match(
                     TagTemplateParser.ARGS_START
                 )
@@ -1736,21 +1592,21 @@ class TagTemplateParser(Parser):
 
             elif la_ == 4:
                 self.enterOuterAlt(localctx, 4)
-                self.state = 102
+                self.state = 91
                 localctx.errorUnclosedArgumentList = self.match(
                     TagTemplateParser.ARGS_START
                 )
-                self.state = 103
+                self.state = 92
                 self.argument()
-                self.state = 108
+                self.state = 97
                 self._errHandler.sync(self)
                 _la = self._input.LA(1)
                 while _la == 14:
-                    self.state = 104
+                    self.state = 93
                     self.match(TagTemplateParser.ARG_SEPARATOR)
-                    self.state = 105
+                    self.state = 94
                     self.argument()
-                    self.state = 110
+                    self.state = 99
                     self._errHandler.sync(self)
                     _la = self._input.LA(1)
 
@@ -1795,28 +1651,28 @@ class TagTemplateParser(Parser):
         localctx = TagTemplateParser.ArgumentContext(self, self._ctx, self.state)
         self.enterRule(localctx, 10, self.RULE_argument)
         try:
-            self.state = 118
+            self.state = 107
             self._errHandler.sync(self)
-            la_ = self._interp.adaptivePredict(self._input, 14, self._ctx)
+            la_ = self._interp.adaptivePredict(self._input, 11, self._ctx)
             if la_ == 1:
                 self.enterOuterAlt(localctx, 1)
-                self.state = 113
+                self.state = 102
                 self.match(TagTemplateParser.ARG_NAME)
-                self.state = 114
+                self.state = 103
                 self.match(TagTemplateParser.ARG_EQUALS)
-                self.state = 115
+                self.state = 104
                 self.argumentValue()
                 pass
 
             elif la_ == 2:
                 self.enterOuterAlt(localctx, 2)
-                self.state = 116
+                self.state = 105
                 self.match(TagTemplateParser.ARG_NAME)
                 pass
 
             elif la_ == 3:
                 self.enterOuterAlt(localctx, 3)
-                self.state = 117
+                self.state = 106
                 self.argumentValue()
                 pass
 
@@ -1861,7 +1717,7 @@ class TagTemplateParser(Parser):
         self._la = 0  # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 120
+            self.state = 109
             _la = self._input.LA(1)
             if not ((((_la) & ~0x3F) == 0 and ((1 << _la) & 229376) != 0)):
                 self._errHandler.recoverInline(self)
@@ -1902,7 +1758,7 @@ class TagTemplateParser(Parser):
         self.enterRule(localctx, 14, self.RULE_rawText)
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 122
+            self.state = 111
             self.match(TagTemplateParser.TEXT)
         except RecognitionException as re:
             localctx.exception = re

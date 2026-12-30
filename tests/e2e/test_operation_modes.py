@@ -80,6 +80,15 @@ class CommonModeTestsBase(CliTestsBase):
 
 @pytest.mark.parametrize("mode_flag", ["-n", "--name", None])
 class TestNameMode(CommonModeTestsBase):
+    def test_suffix_after_pipe(self, text_data_dir: Path, mode_flag: str):
+        stdout, stderr, error_code = run_tempren(
+            mode_flag, "%Base()|%Upper()-copy%Ext()", text_data_dir
+        )
+
+        assert error_code == ErrorCode.SUCCESS
+        assert (text_data_dir / "HELLO-copy.txt").exists()
+        assert (text_data_dir / "MARKDOWN-copy.md").exists()
+
     def test_name_mode(self, text_data_dir: Path, mode_flag: str):
         stdout, stderr, error_code = run_tempren(
             mode_flag, "%Upper(){%Name()}", text_data_dir
