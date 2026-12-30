@@ -89,6 +89,28 @@ class TestVariousFlags(CliTestsBase):
         assert "start - " in stdout
         assert "Generates sequential numbers" in stdout
 
+    @pytest.mark.parametrize(
+        "query, expected",
+        [
+            ("SEQUENTIAL", ["Core.Count"]),
+            ("if context is present", ["Core.Base", "Core.Dir", "Core.Ext"]),
+        ],
+    )
+    def test_help_searches_tag_descriptions(self, query: str, expected: list[str]):
+        stdout, stderr, error_code = run_tempren_process("--help", query)
+
+        assert error_code == ErrorCode.SUCCESS
+        assert not stderr
+        assert [line.split()[0] for line in stdout.splitlines()] == expected
+
+    @pytest.mark.parametrize("query", ["   ", "no.such.phrase"])
+    def test_help_unmatched_phrase(self, query: str):
+        stdout, stderr, error_code = run_tempren_process("-h", query)
+
+        assert error_code == ErrorCode.USAGE_ERROR
+        assert not stdout
+        assert "No matching tags" in stderr
+
     @pytest.mark.parametrize("flag", ["-h", "--help"])
     def test_help_tag_in_category_documentation(self, flag: str):
         stdout, stderr, error_code = run_tempren_process(flag, "Image.Width")

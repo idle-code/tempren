@@ -114,6 +114,13 @@ tempren --help-manual
 tempren --help [Category.]TagName
 ```
 
+If the argument does not name a tag, `--help` searches the short and long tag descriptions for the phrase, ignoring case.
+Use a qualified name from the results to read the full documentation.
+```commandline
+tempren --help "sequential numbers"
+tempren --help Core.Count
+```
+
 To find out which tags are available to use in the templates, `--list-tags`/`-l` flag can be used:
 ```commandline
 tempren --list-tags
