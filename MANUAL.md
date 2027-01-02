@@ -333,6 +333,14 @@ For example, to include only image files that are not PNGs, the following filter
 > Therefore, above expression could be rendered as: \
 > `True and not ".png".endswith("png")`
 
+> Note: Be careful when using [pipes](#pipe-list-sugar) in filtering templates - a pipe passes **everything** to its left to the next tag, including the Python code.
+> In the following expression `Upper` receives the whole `%Size() > 1024 and %Base()` part (not just the base name), so the comparison is always false and no file is matched: \
+> `%Size() > 1024 and %Base()|%Upper() == "REPORT"` \
+> If the expression ends with the piped tag, the opposite happens: the result is a non-empty string, so every file is matched. \
+> Use curly braces to limit the context to a single tag: \
+> `%Size() > 1024 and %Upper(){%Base()} == "REPORT"` \
+> The same applies to the [sorting templates](#template-based-sorting).
+
 ## Glob filtering
 Glob filtering allows to include/exclude files based on the [glob expression](https://en.wikipedia.org/wiki/Glob_(programming)) matching their filenames. People used to the terminal should be familiar with this kind of filtering as it's the same one used by most *nix shells.
 
